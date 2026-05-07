@@ -40,9 +40,8 @@ namespace Boids
         }
 
 
-        private (float xVel,float yVel) Avoid(Boid boid,float distance, float power)
+        private (float xVel,float yVel) Avoid(Boid boid,float distance, float power, List<Boid> neighbors)
         {
-            var neighbors = Boids.Where(x => x.GetDistance(boid) < distance);
             (float sumClosenessX, float sumClosenessY) = (0, 0);
             foreach(var n in neighbors)
             {
@@ -54,9 +53,9 @@ namespace Boids
 
 
         }
-        private (float xVel, float yVel) Align(Boid boid, float distance, float power)
+        private (float xVel, float yVel) Align(Boid boid, float distance, float power,List<Boid> neighbors)
         {
-            var neighbors = Boids.Where(x => x.GetDistance(boid) < distance);
+            
             float meanXvel = neighbors.Sum(x => x.xvel) / neighbors.Count();
             float meanYvel = neighbors.Sum(x => x.yvel) / neighbors.Count();
             float dXvel = meanXvel - boid.xvel;
@@ -64,9 +63,8 @@ namespace Boids
             return (dXvel * power, dYvel * power);
         }
 
-        private (float xVel, float yVel) Flock(Boid boid, float distance, float power)
+        private (float xVel, float yVel) Flock(Boid boid, float distance, float power, List<Boid> neighbors)
         {
-            var neighbors = Boids.Where(x => x.GetDistance(boid) < distance);
             float meanX = neighbors.Sum(x => x.x) / neighbors.Count();
             float meanY = neighbors.Sum(x => x.x) / neighbors.Count();
             float deltaCenterX = meanX - boid.x;
@@ -85,11 +83,13 @@ namespace Boids
 
         public void Advance(bool bounceOffWalls = true, bool wrapAroundEdges = false)
         {
+          
             foreach (var boid in Boids)
             {
-                (float flockXvel, float flockYvel) = Flock(boid, FlockDistance, FlockPower);
-                (float alignXvel, float alignYvel) = Align(boid, AlignDistance, AlignPower);
-                (float avoidXvel, float avoidYvel) = Avoid(boid, AvoidDistance, AvoidPower);
+                var neighbors = Boids.Where(x => x.GetDistance(boid) < distance);
+                (float flockXvel, float flockYvel) = Flock(boid, FlockDistance, FlockPower, neighbors);
+                (float alignXvel, float alignYvel) = Align(boid, AlignDistance, AlignPower, neighbors);
+                (float avoidXvel, float avoidYvel) = Avoid(boid, AvoidDistance, AvoidPower, neighbors);
                 (float predXvel, float predYval) = Predator(boid, PredatorDistance, PredatorPower);
                 boid.xvel += flockXvel + avoidXvel + alignXvel + predXvel;
                 boid.yvel += flockYvel + avoidYvel + alignYvel + predYval;

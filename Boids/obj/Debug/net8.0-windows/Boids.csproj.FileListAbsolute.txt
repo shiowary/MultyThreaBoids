@@ -14,3 +14,13 @@ C:\Users\Lsetz\OneDrive\Desktop\project folder\GameOfLife\GameOfLife\obj\Debug\n
 C:\Users\Lsetz\OneDrive\Desktop\project folder\GameOfLife\GameOfLife\obj\Debug\net8.0-windows\ref\Boids.dll
 C:\Users\Lsetz\OneDrive\Desktop\project folder\GameOfLife\GameOfLife\obj\Debug\net8.0-windows\Boids.Viewer.FormRender.resources
 C:\Users\Lsetz\OneDrive\Desktop\project folder\GameOfLife\GameOfLife\obj\Debug\net8.0-windows\Boids.csproj.GenerateResource.cache
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.Viewer.FormRender.resources
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.csproj.GenerateResource.cache
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.AssemblyInfoInputs.cache
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.AssemblyInfo.cs
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.csproj.CoreCompileInputs.cache
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.sourcelink.json
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.dll
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\refint\Boids.dll
+C:\Users\Lsetz\OneDrive\Desktop\project folder\MultyThreadBoids\MultyThreaBoids\Boids\obj\Debug\net8.0-windows\Boids.pdb

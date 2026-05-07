@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Boid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Boid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\FormRender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FormRender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Renderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Renderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Boids.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Boids.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Field.cs",
+              "DocumentMoniker": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Field.cs",
+              "RelativeDocumentMoniker": "Field.cs",
+              "ToolTip": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Field.cs",
+              "RelativeToolTip": "Field.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:24:40.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Boid.cs",
+              "DocumentMoniker": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Boid.cs",
+              "RelativeDocumentMoniker": "Boid.cs",
+              "ToolTip": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Boid.cs",
+              "RelativeToolTip": "Boid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:24:38.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormRender.cs",
+              "DocumentMoniker": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\FormRender.cs",
+              "RelativeDocumentMoniker": "FormRender.cs",
+              "ToolTip": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\FormRender.cs",
+              "RelativeToolTip": "FormRender.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:24:33.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Renderer.cs",
+              "DocumentMoniker": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Renderer.cs",
+              "RelativeDocumentMoniker": "Renderer.cs",
+              "ToolTip": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Renderer.cs",
+              "RelativeToolTip": "Renderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:24:31.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Boids.csproj",
+              "DocumentMoniker": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Boids.csproj",
+              "RelativeDocumentMoniker": "Boids.csproj",
+              "ToolTip": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Boids.csproj",
+              "RelativeToolTip": "Boids.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T14:24:25.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lsetz\\OneDrive\\Desktop\\project folder\\MultyThreadBoids\\MultyThreaBoids\\Boids\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:23:59.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
